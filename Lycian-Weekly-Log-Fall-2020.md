@@ -5,3 +5,4 @@ _Goals:_
 * Create an inventory of the symbols including variants.
 
 _Notes_:
+* 
