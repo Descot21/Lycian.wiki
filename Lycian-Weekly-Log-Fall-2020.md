@@ -4,5 +4,7 @@ _Goals:_
 * Identify the nature of the Lycian writing system. 
 * Create an inventory of the symbols including variants.
 
-_Notes_:
-* 
+_Observations_:
+* It seems to be an alphabetical system with some ligatures (see "funky symbol").
+* The letters are written from left to right based on the gaps at the end of the inscriptions on the right side. 
+* Many of the letters resemble Greek letters. Some inscriptions even seem to contain Greek words. 
