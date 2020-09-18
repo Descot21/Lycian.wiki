@@ -30,14 +30,14 @@ _Observations - TL 117:_:
 
 _Observations - TL 25:_: 
 * Some comparisons I noticed: 
-* ![ΑΔΕΛΦΙΔΟΘΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.4425,0.6551,0.5388,0.05337&wID=150&CVT=JPEG) and ![ΑΔΕΛΦΙΔΟΘΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.3698,0.8899,0.4643,0.04438&wID=150&CVT=JPEG) correspond to ![Tutas](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.02175,0.2989,0.2318,0.06067&wID=150&CVT=JPEG) and ![Tutas](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.5674,0.5124,0.3120,0.07191&wID=150&CVT=JPEG) 
+* ![ΑΔΕΛΦΙΔΟΘΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.4425,0.6551,0.5388,0.05337&wID=150&CVT=JPEG) and ![ΑΔΕΛΦΙΔΟΘΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.3698,0.8899,0.4643,0.04438&wID=150&CVT=JPEG) correspond to ![Tutas](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.02175,0.2989,0.2318,0.06067&wID=150&CVT=JPEG) and ![Tutas](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.5674,0.5124,0.3120,0.07191&wID=150&CVT=JPEG). 
+* The second of the lycian words has an extra letter. Perhaps this is an indication of inflection? 
+
+_Common Patters_:
+* The ending ![iya](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.2046,0.04246,0.1338,0.1362&wID=100&CVT=JPEG) repeats a good number of times: [TL 117](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.2046,0.04246,0.1338,0.1362&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.6255,0.06296,0.1048,0.1186&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.6782,0.1889,0.09978,0.1069), 
 
 
-
-
-
-
-
+***
 
 
 ### **Week 1: 9/7-9/11**
