@@ -10,7 +10,7 @@ _Texts Evaluated:_
 * [TL 56](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0005)
 * [TL 6](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0005@0.04405,0.08133,0.1924,0.1813)
 
-_Observations - TL 117:_: 
+_Observations - [TL 117](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.03543,0.5168,0.1764,0.1215&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.3131,0.8521,0.2589,0.1186&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.7505,0.4290,0.1612,0.1376&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.3362,0.6501,0.3116,0.1245&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.4678,0.1742,0.3051,0.1274)_: 
 * I noticed a connection between ![ΣΙΔΑΡΙΟΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3413,0.6545,0.3073,0.1098&wID=150&CVT=JPEG) and the Lycian word ![/Sidariye/](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.4787,0.1728,0.2892,0.1332&wID=150&CVT=JPEG). Through this comparison, I determined the following correlations between the vocalizations of Lycian letters: 
 * Σ corresponds to ![Sigma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.02756,0.2965,0.02191,0.1491&wID=30&CVT=JPEG)
 * Ι (iota) corresponds to ![Epsilon](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.1173,0.2898,0.02261,0.1524&wID=30&CVT=JPEG)
