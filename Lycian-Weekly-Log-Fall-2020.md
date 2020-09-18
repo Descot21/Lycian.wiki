@@ -5,7 +5,7 @@ _Goals:_
 * Find consistent functional units. Is this an inflected or uninflected system? 
 
 _Texts Evaluated:_
-* TL 117
+* [TL 117](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.03760,0.05710,0.3153,0.1215&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.7556,0.4261,0.1620,0.1449&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.03543,0.5168,0.1764,0.1215&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.3131,0.8521,0.2589,0.1186&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.8749,0.3192,0.06435,0.1040&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.3861,0.4158,0.07592,0.1215)
 
 _Observations_: 
 * TL 117: I noticed a connection between ![ΣΙΔΑΡΙΟΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3413,0.6545,0.3073,0.1098&wID=150&CVT=JPEG) and the Lycian word ![/Sidariye/](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.4787,0.1728,0.2892,0.1332&wID=150&CVT=JPEG). Through this comparison, I determined the following correlations between the vocalizations of Lycian letters: 
