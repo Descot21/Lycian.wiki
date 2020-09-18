@@ -8,7 +8,7 @@ _Texts Evaluated:_
 * TL 117
 
 _Observations_: 
-* TL 117: I noticed a connection between ΣΔΑΡΙΟΣ [ΣΙΔΑΡΙΟΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3413,0.6545,0.3073,0.1098&wID=500&CVT=JPEG) and the Lycian text [Sidariye](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.4787,0.1728,0.2892,0.1332&wID=500&CVT=JPEG)
+* TL 117: I noticed a connection between![ΣΙΔΑΡΙΟΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3413,0.6545,0.3073,0.1098&wID=500&CVT=JPEG) and the Lycian text ![/Sideriya/](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.4787,0.1728,0.2892,0.1332&wID=500&CVT=JPEG). 
 
 
 
