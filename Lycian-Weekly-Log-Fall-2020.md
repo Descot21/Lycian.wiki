@@ -1,4 +1,4 @@
-### **Week 1: 7/9-11/9**
+### **Week 1: 9/14-9/18**
 
 _Goals:_ 
 * Use the bilingual texts to determine the vocalization of the Lycian symbols. 
@@ -6,9 +6,10 @@ _Goals:_
 
 _Texts Evaluated:_
 * [TL 117](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.03760,0.05710,0.3153,0.1215&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.7556,0.4261,0.1620,0.1449&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.03543,0.5168,0.1764,0.1215&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.3131,0.8521,0.2589,0.1186&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.8749,0.3192,0.06435,0.1040&urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.3861,0.4158,0.07592,0.1215)
+* [TL 25](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0003@0.5674,0.5124,0.3120,0.07191&urn=urn:cite2:lycian:hc.v1:2007.02.0003@0.02175,0.2989,0.2318,0.06067&urn=urn:cite2:lycian:hc.v1:2007.02.0003@0.02300,0.2348,0.3381,0.06292&urn=urn:cite2:lycian:hc.v1:2007.02.0003@0.5183,0.3787,0.4518,0.06742&urn=urn:cite2:lycian:hc.v1:2007.02.0003@0.6196,0.7455,0.2368,0.04831&urn=urn:cite2:lycian:hc.v1:2007.02.0003@0.08390,0.7910,0.3599,0.05056)
 
-_Observations_: 
-* TL 117: I noticed a connection between ![ΣΙΔΑΡΙΟΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3413,0.6545,0.3073,0.1098&wID=150&CVT=JPEG) and the Lycian word ![/Sidariye/](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.4787,0.1728,0.2892,0.1332&wID=150&CVT=JPEG). Through this comparison, I determined the following correlations between the vocalizations of Lycian letters: 
+_Observations - TL 117:_: 
+* I noticed a connection between ![ΣΙΔΑΡΙΟΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3413,0.6545,0.3073,0.1098&wID=150&CVT=JPEG) and the Lycian word ![/Sidariye/](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.4787,0.1728,0.2892,0.1332&wID=150&CVT=JPEG). Through this comparison, I determined the following correlations between the vocalizations of Lycian letters: 
 * Σ corresponds to ![Sigma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.02756,0.2965,0.02191,0.1491&wID=30&CVT=JPEG)
 * Ι (iota) corresponds to ![Epsilon](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.1173,0.2898,0.02261,0.1524&wID=30&CVT=JPEG)
 * Δ corresponds to ![Delta](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.6848,0.2446,0.02933,0.1441&wID=30&CVT=JPEG)
@@ -25,7 +26,11 @@ _Observations_:
 * H also corresponds to ![Tiwaz](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.03977,0.04392,0.05712,0.1303&wID=30&CVT=JPEG). This suggests that this sign represents a vowel somewhere in between /a/ and a long /e/. 
 
 * This word: ![tidaimi](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.1453,0.2943,0.2784,0.1098&wID=150&CVT=JPEG)and ![tidaimi](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.4693,0.4187,0.2820,0.1245&wID=150&CVT=JPEG) appear twice in the same passage. There are two words that repeat in the Greek text: ΥΙΟΣ/ΥΙΩΙ and ΚΑΙ. This word probably corresponds to one of these Greek words. The Greek ΥΙΟΣ/ΥΙΩΙ is inflected, while the Lycian word is not. KAI is not inflected in Greek. If this word corresponds to ΥΙΟΣ/ΥΙΩΙ, that means that Lycian does not inflect in the same way that Greek does. If it corresponds to KAI, then no change in assumption. I'm prone to believe this word means ΥΙΟΣ because of it's placement in the text and the length (that would be a long word for a conjunction).
-* This word: ![sa](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.8749,0.3192,0.06435,0.1040&wID=50&CVT=JPEG) and ![sa](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3861,0.4158,0.07592,0.1215&wID=50&CVT=JPEG) appear twice in the text. One example appears attached to the following word on line 4: ![satidaimi](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3839,0.4261,0.3673,0.1274&wID=150&CVT=JPEG:). I'm not certain, but based on the two words in the Greek text that repeat, I can assume this word corresponds to KAI. It's also interesting that this word could be separated by a colon or attached to the word that follows.  
+* This word: ![sa](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.8749,0.3192,0.06435,0.1040&wID=50&CVT=JPEG) and ![sa](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3861,0.4158,0.07592,0.1215&wID=50&CVT=JPEG) appear twice in the text. One example appears attached to the following word on line 4: ![satidaimi](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3839,0.4261,0.3673,0.1274&wID=150&CVT=JPEG:). I'm not certain, but based on the two words in the Greek text that repeat, I can assume this word corresponds to KAI. It's also interesting that this word could be separated by a colon or attached to the word that follows.
+
+_Observations - TL 117:_: 
+* Some comparisons I noticed: 
+* ![ΑΔΕΛΦΙΔΟΘΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.4425,0.6551,0.5388,0.05337&wID=150&CVT=JPEG) and ![ΑΔΕΛΦΙΔΟΘΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.3698,0.8899,0.4643,0.04438&wID=150&CVT=JPEG) correspond to ![Tutas](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.02175,0.2989,0.2318,0.06067&wID=150&CVT=JPEG) and ![Tutas](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0003.tif&RGN=0.5674,0.5124,0.3120,0.07191&wID=150&CVT=JPEG) 
 
 
 
@@ -35,7 +40,7 @@ _Observations_:
 
 
 
-### **Week 1: 7/9-11/9**
+### **Week 1: 9/7-9/11**
 
 _Goals:_ 
 * Identify the nature of the Lycian writing system. 
