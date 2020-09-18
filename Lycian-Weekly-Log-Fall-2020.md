@@ -9,11 +9,14 @@ _Texts Evaluated:_
 
 _Observations_: 
 * TL 117: I noticed a connection between[ΣΙΔΑΡΙΟΣ](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3413,0.6545,0.3073,0.1098&wID=500&CVT=JPEG) and the Lycian text [/Sideriya/](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.4787,0.1728,0.2892,0.1332&wID=500&CVT=JPEG). Through this comparison, I determined the following correlations between the vocalizations of Lycian letters: 
-* Σ corresponds to ![Sigma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.02756,0.2965,0.02191,0.1491&wID=50&CVT=JPEG)
-* Ι (iota) corresponds to ![Epsilon](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.1173,0.2898,0.02261,0.1524&wID=50&CVT=JPEG)
-* Δ corresponds to ![Delta](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.6848,0.2446,0.02933,0.1441&wID=50&CVT=JPEG)
-* Α corresponds to ![Tiwaz](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.03977,0.04392,0.05712,0.1303&wID=50&CVT=JPEG)
-* Ρ corresponds to ![Rho](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.6876,0.04188,0.01943,0.1658&wID=50&CVT=JPEG)
+* Σ corresponds to ![Sigma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.02756,0.2965,0.02191,0.1491&wID=30&CVT=JPEG)
+* Ι (iota) corresponds to ![Epsilon](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.1173,0.2898,0.02261,0.1524&wID=30&CVT=JPEG)
+* Δ corresponds to ![Delta](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.6848,0.2446,0.02933,0.1441&wID=30&CVT=JPEG)
+* Α corresponds to ![Tiwaz](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.03977,0.04392,0.05712,0.1303&wID=30&CVT=JPEG)
+* Ρ corresponds to ![Rho](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.6876,0.04188,0.01943,0.1658&wID=30&CVT=JPEG)
+
+* Based on its resemblance of the Phoenician alef and the archaic Greek alpha, it seems probable that this sign ![Wunjo 2](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0084.tif&RGN=0.5857,0.3210,0.07857,0.1439&wID=30&CVT=JPEG) corresponds to a vowel of some sort. Probably "a" or "e" based on the sound it corresponds to in other languages. 
+* Because ![I Without Serif](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0054.tif&RGN=0.3557,0.5827,0.01253,0.1599&wID=30&CVT=JPEG) sits between two potential vowel signs, I have rendered it as an intervocalic. Probably something like the English "y" or the Finnish "j": /j/. 
 
 
 
