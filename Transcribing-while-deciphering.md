@@ -6,5 +6,5 @@ Use [this guide](https://github.com/neelsmith/trmilli/blob/master/sources/charac
 
 > eb-27-18-16-27:
 
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0050.tif&RGN=0.005027,0.09836,0.1304,0.3811&wID=500&CVT=JPEG)
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0050.tif&RGN=0.005027,0.09836,0.1300,0.3811&wID=500&CVT=JPEG)
 
