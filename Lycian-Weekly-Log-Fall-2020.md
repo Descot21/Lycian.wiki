@@ -36,6 +36,8 @@ _Common Patterns_:
 
 * This word: ![sa](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.8749,0.3192,0.06435,0.1040&wID=50&CVT=JPEG) and ![sa](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3861,0.4158,0.07592,0.1215&wID=50&CVT=JPEG) appear twice in the text. One example appears attached to the following word on line 4: ![satidaimi](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0004.tif&RGN=0.3839,0.4261,0.3673,0.1274&wID=150&CVT=JPEG:). I'm not certain, but based on the two words in the Greek text that repeat, I can assume this word corresponds to KAI. It's also interesting that this word could be separated by a colon or attached to the word that follows.This word also appears in [TL 56](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0005@0.04162,0.3720,0.2205,0.1520) and in [TL 6](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0001@0.7504,0.1392,0.2048,0.1117) in the combined form.  
 
+* Why colon = punctuation???
+*why is Lycian worth doing from the ground-up.  
 
 
 
