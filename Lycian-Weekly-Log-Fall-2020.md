@@ -1,4 +1,17 @@
-### **Week 1: 9/14-9/18**
+### **Week 3: 9/21-9/25**
+
+_Goals:_ 
+* Write Up justification for why the Lycian colon should be classified as a punctuation. 
+* Draft a document explaining this why I'm doing this project the way I am.  
+* Continue to record repeated "tokens" in the Lycian texts. Note potential syntactical units (inflection) and word units. 
+* Continue to decipher the Lycian script using bilinguals. 
+
+_Texts Evaluated:_
+
+
+
+
+### **Week 2: 9/14-9/18**
 
 _Goals:_ 
 * Use the bilingual texts to determine the vocalization of the Lycian symbols. 
