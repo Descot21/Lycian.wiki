@@ -11,7 +11,11 @@ _Texts Evaluated:_
 
 _Observations:_
 * Here's a new letter form: ![gamma](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0068.tif&RGN=0.6872,0.1558,0.03815,0.2944&wID=50&CVT=JPEG). It's found in these inscriptions: [TL ?](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0068@0.3232,0.4502,0.03052,0.2857&urn=urn:cite2:lycian:hc.v1:2007.02.0068@0.6872,0.1558,0.03815,0.2944&urn=urn:cite2:lycian:hc.v1:2007.02.0068@0.9210,0.3939,0.03542,0.3550), [TL ?](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0092@0.7035,0.2772,0.04515,0.1036&urn=urn:cite2:lycian:hc.v1:2007.02.0092@0.7156,0.3608,0.03988,0.09863&urn=urn:cite2:lycian:hc.v1:2007.02.0092@0.4191,0.1773,0.03160,0.09238&urn=urn:cite2:lycian:hc.v1:2007.02.0092@0.2521,0.5980,0.05342,0.09363). 
-* The term _aba_
+* The term _eb_ appears quite regularly at the beginning of texts. It has different letters attached behind it, so this could be an inflectional unit (like the conjugations in Arabic), a prefix, or just a common linguistic unit. 
+* _ebeija_: [TL 117](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.03471,0.01318,0.3073,0.1654),
+* _eb-27-18-16-27_: [TL 6](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0001@0.009649,0.06014,0.1171,0.09450), [TL 23](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0002@0.08154,0.06084,0.2976,0.08935), [TL 56](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0005@0.04486,0.08800,0.1981,0.2000), [TL 70](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0020@0.01625,0.02178,0.2693,0.2194), [TL ?](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0018@0.02743,0.05391,0.1460,0.3100),  
+* _eb-29-18-16-29_: [TL 143](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0008@0.01206,0.2911,0.1385,0.1472)\
+* _ebe-18-16-27
 
 
 
