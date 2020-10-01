@@ -1,3 +1,16 @@
+### **Week 3: 9/28-10/2**
+
+_Goals:_
+
+_Observations:_
+* [TL 70](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0020@0.2841,0.6918,0.2170,0.2630&urn=urn:cite2:lycian:hc.v1:2007.02.0020@0.01555,0.2379,0.2958,0.2228): The Greek name ΣΠΙΓΑΣΑ appears in the last line. I think the Lycian unit, _sbi-12-a-9-a_, is the Lycian counterpart. The number of characters is the same in both of the words (7), and the first three letters correspond to each other phonetically. The Lycian letter _12_ resembles a Greek _K_, and it's been established that the Lycian alphabet borrowed heavily from the Greek alphabet. The third Lycian letter, _9_, poses a problem. It resembles a Greek _I_, so it could be a vowel sound that resembles an iota. This is not the case in TL 117's ΣΙΔΑΡΙΟΣ in which the Lycian letter "_i_" in _sederije_ replaces the iota. If _9_ does represent a vowel sound, it could represent a variation on the Lycian _i_ (perhaps a long i?), or an example of spelling variation. However, I don't think _9_ is a vowel sound. After all, it's replacing a Greek Σ. So _9_ probably represents a syllabic of some sort. But again, TL 117's _sederije_ presents a problem, because the Lycian _s_ replaces the sigma in ΣΙΔΑΡΙΟΣ. I'm inclined to believe _9_ represents a voiced syllabic \z\ . It would not represent an \s\ sound because the Lycian _s_ already does that job. But, because it's still standing in for a Σ, its value has to be similar. And, because the Lycian word tends to want voiced sounds (the Π is represented by the Lycian _b_), that means that _9_ could be the voiced equivalent of _s_, \z\ . That means ΣΠΙΓΑΣΑ = _sbikaza_
+ 
+* ![_12_](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.1537,0.2513,0.03004,0.1977&wID=50&CVT=JPEG) = k
++ ![_9_](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.2318,0.2496,0.03958,0.1843&wID=50&CVT=JPEG) = z  
+
+***
+
+
 ### **Week 3: 9/21-9/25**
 
 _Goals:_ 
