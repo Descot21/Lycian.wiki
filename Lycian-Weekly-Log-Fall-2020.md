@@ -8,6 +8,8 @@ _Observations:_
 * ![_12_](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.1537,0.2513,0.03004,0.1977&wID=50&CVT=JPEG) = k
 + ![_9_](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.2318,0.2496,0.03958,0.1843&wID=50&CVT=JPEG) = z  
 
+* TL 120: 
+
 ***
 
 
