@@ -50,6 +50,18 @@ e-29-eteija = probably a proper name. It's the fifth word in the sentence, which
 
 Translation = "e-29-eteija constructed this monument for himself, his wife, and his son"<br/> 
 
+[TL 52](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0011)
+
+ebENnE : prNnawu : mEn<br/>
+eprNnawatE : 28-anadaza : 28-rp<br/>
+piladi : ebbi : se tideime<br/>
+
+28-anadaza is in the fifth position. Most likely the proper name of the person who built the tomb.<br/> 
+piladi = contains _ladi_/wife. Perhaps _pi_ is a prepositon?<br/>
+prNnawu/eprNnawatE = these words contain the same "_prNnaw_" unit. Probably different conjugations of "contruct"<br/> 
+mEn = ? a particle like greek μεν?<br/> 
+28-rp = TL 117/123 _rppi/_rppi = ΕΑΥΤΩΙ?
+
 
 ***
 
