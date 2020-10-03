@@ -9,7 +9,47 @@ _Observations:_
 + ![_9_](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/lycian/hc/v1/2007.02.0020.tif&RGN=0.2318,0.2496,0.03958,0.1843&wID=50&CVT=JPEG) = z  
 
 * [TL 123](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0148@0.007046,0.09910,0.2076,0.4865&urn=urn:cite2:lycian:hc.v1:2007.02.0148@0.4938,0.1802,0.2672,0.4775&urn=urn:cite2:lycian:hc.v1:2007.02.0148@0.5615,0.6486,0.09756,0.3468&urn=urn:cite2:lycian:hc.v1:2007.02.0148@0.2916,0.5721,0.1014,0.3784&urn=urn:cite2:lycian:hc.v1:2007.02.0148@0.1561,0.5901,0.1203,0.3694&urn=urn:cite2:lycian:hc.v1:2007.02.0148@0.4396,0.62----61,0.1160,0.3739) / [TL 117](): The following words repeat without variation: _prNnawatE_ (made/built/constructed?), _ladi_ (wife), _tideimi_ (son), _28-rrpi_ (for himself?), and _se_ (and). These words repeat with variation: [_atli_](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0148@0.1550,0.5631,0.1312,0.4189)/[_etli_](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.5756,0.2855,0.1475,0.1347), [_mEti_](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0148@0.3610,0.1802,0.1220,0.4414)/[_meti_](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.7419,0.03807,0.2184,0.1537), [_ebENnE_](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0148@0.003252,0.1441,0.2119,0.4550), [_ebeija_](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0004@0.04266,0.02928,0.2928,0.1523).
-* See document entitled "transcriptions"      
+* See document entitled "transcriptions"
+
+_Transcriptions:_ 
+
+[TL 117](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0004)
+
+ebeija : erawazija : meti :<br/> 
+prNnawatE : siderije : perm_<br/>
+ne : tideimi_rppi : etlie-28-bise<br/>
+ladi : e-28-bi : setideimi: pubie<br/>
+leje. ΤΟ ΜΝΗΜΑ ΤΟΔ ΕΠ-<br/>
+ΟΙΗΣΑΤΟ ΣΙΔΑΡΙΟΣ ΠΑΡΜΕΝΟ-<br/>
+ΝΤΟΣ ΥΙΟΣ ΕΑΥΤΩΙ ΚΑΙ ΤΗΙ ΓΥΝ<br/>
+ΙΚΙ ΚΑΙ ΥΙΩΙ ΠΥΒΙΑΛΗ.<br/>
+
+siderije = ΣΙΔΑΡΙΟΣ<br/>
+pubieleje = ΠΥΒΙΑΛΗ<br/>
+perm_ne = ΠΑΡΜΕΝΟΝΤΟΣ<br/>
+tideimi = ΥΙΟΣ/ΥΙΩΙ (son)<br/>
+ladi = ΓΥΝ(A)ΙΚΙ (wife)<br/>
+se = KAI (and)<br/>
+
+ebeija : erawazija : meti : prNnawatE = ΤΟ ΜΝΗΜΑ ΤΟΔ' ΕΠΟΙΗΣΑΤΟ<br/>
+ebeija = TO or ΤΟΔ'-- demonstrative<br/>
+erawazija = ΜΝΗΜΑ<br/>
+meti = ?<br/>
+prNnawatE = ΕΠΟΙΗΣΑΤΟ<br/>
+e-28-bi = for? (e.g. for his wife / for his son). e-28-bi occures both as a separated word (line 4) and as a unit in a word (line 3). Perhaps this is a particle that can be combined with words or stand on its own like se.<br/>  
+_rppi = ΕΑΥΤΩΙ?<br/>
+
+[TL 123](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0148)
+
+ebENnE : 29-up-26 : mEti : prNnawatE : e-29-eteija<br/>
+28-rppi : atli : e-28-bi : se : ladi : e-28-bi : se : tideimi<br/>
+
+e-29-eteija = probably a proper name. It's the fifth word in the sentence, which mirrors _siderije_. Plus they both have the same _ija_ ending...inflectional ending?<br/>
+
+26 is probably a nasalized sound, because it causes nazalization in the words that follow it (e.g. mEti vs meti)<br/>
+
+Translation = "e-29-eteija constructed this monument for himself, his wife, and his son"<br/> 
+
 
 ***
 
