@@ -1,3 +1,13 @@
+### **Week 6: 11/2-11/6**
+
+_Goals:_ 
+* Begin the editing process.
+
+_Observations_:
+* I began to edit the following inscriptions: [TL 117](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0004), [TL 25](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0003), [TL 3](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0060), [TL 56](http://www.homermultitext.org/ict2/?urn=urn:cite2:lycian:hc.v1:2007.02.0005)
+* A few questions: check ordering of TEI editing. 
+
+
 ### **Week 4: 9/28-10/2**
 
 _Goals:_
