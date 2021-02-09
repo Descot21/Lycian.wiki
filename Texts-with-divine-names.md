@@ -22,7 +22,7 @@ Editions to check:
 - TL 29
 - TL 45b
 - TL 48
-- TL 56
+- TL 56 *
 - TL 65
 - TL 75
 - TL 76
