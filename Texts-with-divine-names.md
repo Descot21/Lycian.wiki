@@ -15,8 +15,8 @@ Editions to check:
 - TL 112
 * - TL 131
 - TL 135
-* - TL 145
-- TL 149
+ - TL 145
+* - TL 149
 - TL 150
 - TL 26
 - TL 29
