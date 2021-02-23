@@ -30,7 +30,7 @@ Editions to check:
 - TL 83
 * - TL 88
 - TL 93
-- TL 94
+* - TL 94
 
 Wait for later?
 
