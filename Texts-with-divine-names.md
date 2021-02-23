@@ -21,7 +21,6 @@ Editions to check:
 - TL 65
 - TL 76
 - TL 83
-- TL 93
 
 
 Wait for later?
