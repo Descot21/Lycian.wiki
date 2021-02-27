@@ -18,7 +18,6 @@ Editions to check:
 - TL 45b
 - TL 48
 - TL 65
-- TL 76
 - TL 83
 
 
