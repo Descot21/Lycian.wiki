@@ -10,7 +10,6 @@ Editions to check:
 - N312
 - N324
 ----------
-- TL 112
 - TL 145
 - TL 149
 - TL 29
