@@ -10,12 +10,12 @@ Editions to check:
 - N312 - DONE needs citable image
 ----------
 - TL 145
-- TL 149
 - TL 29
 - TL 45b
 - TL 65
 - TL 83
 
+-adkam 2017 Sazak (Eni mahanahi)
 
 Wait for later?
 
