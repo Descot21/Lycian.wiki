@@ -13,7 +13,6 @@ Editions to check:
 - TL 149
 - TL 29
 - TL 45b
-- TL 48
 - TL 65
 - TL 83
 
