@@ -14,8 +14,7 @@ Editions to check:
 - TL 45b
 - TL 65
 - TL 83
-
--adkam 2017 Sazak (Eni mahanahi)
+- adkam 2017 Sazak ("Eni mahanahi")
 
 Wait for later?
 
