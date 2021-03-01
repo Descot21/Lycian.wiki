@@ -2,13 +2,12 @@ Based on index in Bryce
 
 Editions to check:
 
-- N322
+- N322 - DONE needs citable image
 - N314b  (xaxakba)
 - N307a
 - N307c 
-- N311
-- N312
-- N324
+- N311 - DONE needs citable image
+- N312 - DONE needs citable image
 ----------
 - TL 145
 - TL 149
