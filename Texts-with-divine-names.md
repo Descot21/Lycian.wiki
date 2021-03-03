@@ -9,7 +9,6 @@ Editions to check:
 - N311 - DONE needs citable image
 - N312 - DONE needs citable image
 ----------
-- TL 145
 - TL 29
 - TL 45b
 - TL 65
