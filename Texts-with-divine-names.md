@@ -6,7 +6,6 @@ Editions to make:
 - N307a
 - N307c 
 - TL 29
-- TL 45b
 - TL 65
 ---------
 - N322 - DONE needs citable image
