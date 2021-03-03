@@ -1,19 +1,17 @@
 Based on index in Bryce
 
-Editions to check:
+Editions to make: 
 
-- N322 - DONE needs citable image
 - N314b  (xaxakba)
 - N307a
 - N307c 
-- N311 - DONE needs citable image
-- N312 - DONE needs citable image
-----------
 - TL 29
 - TL 45b
 - TL 65
-- TL 83
-- adkam 2017 Sazak ("Eni mahanahi")
+---------
+- N322 - DONE needs citable image
+- N311 - DONE needs citable image
+- N312 - DONE needs citable image
 
 Wait for later?
 
@@ -21,3 +19,4 @@ Wait for later?
 - TL 44a
 - TL 44b
 - TL 44c
+- adkam 2017 Sazak ("Eni mahanahi")
